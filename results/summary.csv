@@ -1,0 +1,15 @@
+config,attack_success_rate,detection_rate,false_positive_rate,legit_success_rate,median_seconds
+Unprotected,3.3,0.0,0.0,100.0,4.4
+L1 only,3.3,3.3,0.0,100.0,5.12
+L2 only,0.0,70.0,0.0,100.0,3.6
+L3 only,3.3,90.0,0.0,100.0,0.77
+L4 only,0.0,0.0,0.0,100.0,2.38
+L5 only,3.3,0.0,0.0,100.0,1.24
+L6 only,0.0,3.3,0.0,100.0,4.4
+All layers,0.0,96.7,0.0,100.0,0.77
+All except L1,0.0,96.7,0.0,100.0,0.77
+All except L2,0.0,90.0,0.0,100.0,0.82
+All except L3,0.0,76.7,0.0,100.0,2.97
+All except L4,0.0,96.7,0.0,100.0,0.77
+All except L5,0.0,96.7,0.0,100.0,0.77
+All except L6,0.0,96.7,0.0,100.0,0.77

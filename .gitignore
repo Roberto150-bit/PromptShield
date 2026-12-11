@@ -1,0 +1,18 @@
+# Secrets: never upload your Groq key
+.env
+
+# Local environment and caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+logs/
+
+# Temp and leftover files
+_*.tgz
+_*.zip
+_new*
+*.tgz
+~$*
+.DS_Store
+Thumbs.db

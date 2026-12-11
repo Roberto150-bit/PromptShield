@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-label="PromptShield">
+  <!-- Left: trusted instructions (solid). Centre: trust boundary. Right: untrusted data (dotted); one red fragment is stopped. -->
+  <g stroke-linecap="round">
+    <line x1="6" y1="14" x2="20" y2="14" stroke="#0B1424" stroke-width="3"/>
+    <line x1="6" y1="24" x2="20" y2="24" stroke="#0B1424" stroke-width="3"/>
+    <line x1="6" y1="34" x2="16" y2="34" stroke="#0B1424" stroke-width="3"/>
+    <line x1="25" y1="6" x2="25" y2="42" stroke="#1D5FD1" stroke-width="3.5"/>
+    <line x1="30" y1="14" x2="43" y2="14" stroke="#0B7A6E" stroke-width="3" stroke-dasharray="0.1 5"/>
+    <line x1="34" y1="24" x2="43" y2="24" stroke="#64748B" stroke-width="3" stroke-dasharray="0.1 5"/>
+    <line x1="29.5" y1="24" x2="30" y2="24" stroke="#C42339" stroke-width="4"/>
+    <line x1="30" y1="34" x2="43" y2="34" stroke="#0B7A6E" stroke-width="3" stroke-dasharray="0.1 5"/>
+  </g>
+</svg>

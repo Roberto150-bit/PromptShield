@@ -1,0 +1,53 @@
+/* PromptShield design tokens (approved Phase 1, revision 2: bright, high-contrast theme).
+   Every colour, font and size used anywhere in the app comes from this file. */
+
+@font-face { font-family: "Inter"; font-weight: 400; font-display: swap; src: url("../fonts/inter-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 500; font-display: swap; src: url("../fonts/inter-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 600; font-display: swap; src: url("../fonts/inter-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Inter"; font-weight: 700; font-display: swap; src: url("../fonts/inter-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 500; font-display: swap; src: url("../fonts/space-grotesk-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 600; font-display: swap; src: url("../fonts/space-grotesk-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Space Grotesk"; font-weight: 700; font-display: swap; src: url("../fonts/space-grotesk-latin-700-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 400; font-display: swap; src: url("../fonts/jetbrains-mono-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono"; font-weight: 500; font-display: swap; src: url("../fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2"); }
+
+:root {
+  /* Surfaces */
+  --page: #F6F8FB;
+  --panel: #FFFFFF;
+  --panel-muted: #EEF2F7;
+  --placeholder: #E6ECF4;
+  --rule: #CBD5E1;
+
+  /* Text (contrast measured on --page) */
+  --ink: #0B1424;          /* 17.6 : 1 */
+  --ink-2: #334155;        /*  9.9 : 1 */
+
+  /* Accents: "-ink" versions are for text, the bright ones for fills and charts */
+  --accent: #1D5FD1;       --accent-fill: #448CFF;
+  --safe: #0B7A6E;         --safe-fill: #2DD4BF;
+  --warn: #8A5A00;         --warn-fill: #F5B84B;
+  --threat: #C42339;       --threat-fill: #FF5263;
+
+  /* Type */
+  --font-display: "Space Grotesk", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
+
+  /* Slide type scale, in px on the 1920 × 1080 stage */
+  --t-title: 112px;
+  --t-headline: 64px;
+  --t-sentence: 34px;
+  --t-label: 24px;         /* smallest text allowed on a slide */
+
+  /* Spacing: 8 px grid */
+  --s1: 8px; --s2: 16px; --s3: 24px; --s4: 32px; --s5: 48px; --s6: 64px; --s7: 96px;
+
+  /* Motion */
+  --t-fast: 160ms;
+  --t-slide: 240ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --t-fast: 0ms; --t-slide: 0ms; }
+}

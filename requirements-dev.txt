@@ -1,0 +1,4 @@
+# Only for automated tests (`make setup-test`). Not needed to present.
+-r requirements.txt
+pytest>=8
+playwright>=1.45
