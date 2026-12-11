@@ -110,8 +110,7 @@ anything up, and PromptShield's own checks still run live.
 ### Presenting
 
 Keys: **←/→** move between slides, **S** toggles the sidebar, **F** goes full screen, **L** jumps to the lab,
-and **Esc** leaves a text box. The PowerPoint version is `deliverables/PromptShield.pptx` and the speaker
-script is `SPEAKER_NOTES.md`.
+and **Esc** leaves a text box. The PowerPoint version is `deliverables/PromptShield.pptx`.
 
 ## Project layout
 
@@ -128,5 +127,4 @@ tests/         Automated tests (they use a fake provider, never shown as real AI
 
 ## Credits
 
-Built by **Roberto Pollicino** for CYB 505 at Quinnipiac University. Research sources are listed in
-`docs/RESEARCH.md` and on the references slide.
+Built by **Roberto Pollicino** for CYB 505 at Quinnipiac University.
